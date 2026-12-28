@@ -31,5 +31,6 @@ Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
 | Library | UUID |
 | --- | --- |
 | [WaterWaveBase](https://github.com/WaterWaveLab/WaterWaveBase.jl) | `afd7bf03-9ec5-4f70-bbf0-93a12d007ba5` |
+| [WaterWaveTestSuite](https://github.com/WaterWaveLab/WaterWaveTestSuite.jl) | `a9ddfc89-8379-4b0a-b837-3f8d1184d7ea` |
 
 Use `Pkg.update()` to take compatible updates. Preserve both `Project.toml` and `Manifest.toml` to reproduce an earlier calculation. Add the two registries and run `Pkg.instantiate()` in that project.
