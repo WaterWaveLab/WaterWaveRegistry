@@ -11,3 +11,7 @@ path = "W/WaterWaveTestSuite"
 [packages.afd7bf03-9ec5-4f70-bbf0-93a12d007ba5]
 name = "WaterWaveBase"
 path = "W/WaterWaveBase"
+
+[packages.e71bfc26-e85f-4b0d-938c-f5d036c101d7]
+name = "WaveTimeSteppers"
+path = "W/WaveTimeSteppers"
