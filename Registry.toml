@@ -1,0 +1,9 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "WaterWaveRegistry"
+repo = "https://github.com/WaterWaveLab/WaterWaveRegistry.git"
+uuid = "f8782329-0153-454f-b6a1-9e4738574017"
+
+[packages.afd7bf03-9ec5-4f70-bbf0-93a12d007ba5]
+name = "WaterWaveBase"
+path = "W/WaterWaveBase"

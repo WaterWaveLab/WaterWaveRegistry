@@ -1,0 +1,35 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# WaterWaveRegistry
+
+WaterWaveLab keeps its own Julia registry. Open Julia 1.10 or later in the project where you want the libraries. Press `]` to enter package mode and add both registries once per depot.
+
+```text
+registry add General https://github.com/WaterWaveLab/WaterWaveRegistry.git
+add WaterWaveBase
+```
+
+General supplies external dependencies such as `FFTW`. Press Backspace at the empty package prompt to return to Julia.
+
+For a script, use the same project and run the lines below.
+
+```julia
+using Pkg
+Pkg.Registry.add("General")
+Pkg.Registry.add(Pkg.RegistrySpec(
+    url = "https://github.com/WaterWaveLab/WaterWaveRegistry.git"))
+Pkg.add("WaterWaveBase")
+```
+
+If Julia finds the same name twice, select the package by UUID. In package mode enter `add WaterWaveBase=afd7bf03-9ec5-4f70-bbf0-93a12d007ba5` to install WaterWaveBase alone. In a script replace the last call above with the explicit specification below.
+
+```julia
+Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
+                        uuid = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"))
+```
+
+| Library | UUID |
+| --- | --- |
+| [WaterWaveBase](https://github.com/WaterWaveLab/WaterWaveBase.jl) | `afd7bf03-9ec5-4f70-bbf0-93a12d007ba5` |
+
+Use `Pkg.update()` to take compatible updates. Preserve both `Project.toml` and `Manifest.toml` to reproduce an earlier calculation. Add the two registries and run `Pkg.instantiate()` in that project.
