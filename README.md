@@ -34,5 +34,8 @@ Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
 | [WaterWaveTestSuite](https://github.com/WaterWaveLab/WaterWaveTestSuite.jl) | `a9ddfc89-8379-4b0a-b837-3f8d1184d7ea` |
 | [WaveTimeSteppers](https://github.com/WaterWaveLab/WaveTimeSteppers.jl) | `e71bfc26-e85f-4b0d-938c-f5d036c101d7` |
 | [WaterWaveBenchmarks](https://github.com/WaterWaveLab/WaterWaveBenchmarks.jl) | `353f8271-4301-45a6-b50a-29583dde0af5` |
+| [ApproximatingSplines](https://github.com/WaterWaveLab/ApproximatingSplines.jl) | `83528a95-dff6-451a-bc93-9b8c749db4fe` |
+| [WaveTurbulence](https://github.com/WaterWaveLab/WaveTurbulence.jl) | `91250859-2822-40df-b84d-97bc48161d2b` |
+| [WaveEnvelopes](https://github.com/WaterWaveLab/WaveEnvelopes.jl) | `a0308b35-836b-4027-8b8a-1973adc92b87` |
 
 Use `Pkg.update()` to take compatible updates. Preserve both `Project.toml` and `Manifest.toml` to reproduce an earlier calculation. Add the two registries and run `Pkg.instantiate()` in that project.
