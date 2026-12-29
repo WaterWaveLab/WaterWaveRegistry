@@ -28,6 +28,10 @@ path = "A/ApproximatingSplines"
 name = "WaveTurbulence"
 path = "W/WaveTurbulence"
 
+[packages.917e140c-f59e-4cb1-9590-bef54f24140d]
+name = "Babenko"
+path = "B/Babenko"
+
 [packages.a0308b35-836b-4027-8b8a-1973adc92b87]
 name = "WaveEnvelopes"
 path = "W/WaveEnvelopes"
