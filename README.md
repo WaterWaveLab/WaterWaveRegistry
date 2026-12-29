@@ -41,5 +41,6 @@ Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
 | [WaveContinuation](https://github.com/WaterWaveLab/WaveContinuation.jl) | `0594c88b-798d-4a06-8836-c31d5322f5b1` |
 | [ClamondGrue](https://github.com/WaterWaveLab/ClamondGrue.jl) | `630d4e9e-f302-4567-8914-e453befcafca` |
 | [ConformalWaterWaves](https://github.com/WaterWaveLab/ConformalWaterWaves.jl) | `409c2684-606d-4919-8aa8-6a61e44d539b` |
+| [DispersiveWaterWaves](https://github.com/WaterWaveLab/DispersiveWaterWaves.jl) | `e3b1a304-c351-46a3-820e-a3ae6bc1d6b1` |
 
 Use `Pkg.update()` to take compatible updates. Preserve both `Project.toml` and `Manifest.toml` to reproduce an earlier calculation. Add the two registries and run `Pkg.instantiate()` in that project.
