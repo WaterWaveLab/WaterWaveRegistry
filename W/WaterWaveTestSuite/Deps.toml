@@ -7,3 +7,7 @@ WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
 ["0.1.1"]
 Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
 WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
+
+["0.1.2"]
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
