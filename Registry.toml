@@ -39,3 +39,7 @@ path = "W/WaterWaveBase"
 [packages.e71bfc26-e85f-4b0d-938c-f5d036c101d7]
 name = "WaveTimeSteppers"
 path = "W/WaveTimeSteppers"
+
+[packages.f40e2b34-6321-4497-9706-ddba9c3c8b68]
+name = "HighOrderSpectral"
+path = "H/HighOrderSpectral"
