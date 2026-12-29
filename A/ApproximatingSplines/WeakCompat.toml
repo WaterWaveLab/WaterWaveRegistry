@@ -1,0 +1,5 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+["0.1.0"]
+Makie = "0.24"
+RecipesBase = "1"
