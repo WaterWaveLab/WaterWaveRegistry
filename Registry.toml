@@ -8,6 +8,10 @@ uuid = "f8782329-0153-454f-b6a1-9e4738574017"
 name = "WaterWaveBenchmarks"
 path = "W/WaterWaveBenchmarks"
 
+[packages.630d4e9e-f302-4567-8914-e453befcafca]
+name = "ClamondGrue"
+path = "C/ClamondGrue"
+
 [packages.83528a95-dff6-451a-bc93-9b8c749db4fe]
 name = "ApproximatingSplines"
 path = "A/ApproximatingSplines"
