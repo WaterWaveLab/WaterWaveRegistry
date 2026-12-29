@@ -4,6 +4,10 @@ name = "WaterWaveRegistry"
 repo = "https://github.com/WaterWaveLab/WaterWaveRegistry.git"
 uuid = "f8782329-0153-454f-b6a1-9e4738574017"
 
+[packages.0594c88b-798d-4a06-8836-c31d5322f5b1]
+name = "WaveContinuation"
+path = "W/WaveContinuation"
+
 [packages.353f8271-4301-45a6-b50a-29583dde0af5]
 name = "WaterWaveBenchmarks"
 path = "W/WaterWaveBenchmarks"
