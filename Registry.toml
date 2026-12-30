@@ -32,6 +32,10 @@ path = "T/TsunamiSources"
 name = "ApproximatingSplines"
 path = "A/ApproximatingSplines"
 
+[packages.84ed5d8c-1676-4f0e-9c1e-c9d9add84c07]
+name = "ContinuationManifolds"
+path = "C/ContinuationManifolds"
+
 [packages.91250859-2822-40df-b84d-97bc48161d2b]
 name = "WaveTurbulence"
 path = "W/WaveTurbulence"
