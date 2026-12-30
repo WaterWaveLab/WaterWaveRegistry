@@ -80,6 +80,10 @@ path = "D/DispersiveWaterWaves"
 name = "WaveTimeSteppers"
 path = "W/WaveTimeSteppers"
 
+[packages.ea711254-d544-4924-b4c4-cc90f027a498]
+name = "WaveStatistics"
+path = "W/WaveStatistics"
+
 [packages.f40e2b34-6321-4497-9706-ddba9c3c8b68]
 name = "HighOrderSpectral"
 path = "H/HighOrderSpectral"
