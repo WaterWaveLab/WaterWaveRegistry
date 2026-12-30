@@ -52,5 +52,6 @@ Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
 | [MaslovEvans](https://github.com/WaterWaveLab/MaslovEvans.jl) | `acb301f4-cfaa-4f82-8a90-461e17903e41` |
 | [WaveStatistics](https://github.com/WaterWaveLab/WaveStatistics.jl) | `ea711254-d544-4924-b4c4-cc90f027a498` |
 | [UnstablePeriodicOrbits](https://github.com/WaterWaveLab/UnstablePeriodicOrbits.jl) | `4586b77f-49ff-41f4-a090-8a0018f4a35f` |
+| [SolitonGases](https://github.com/WaterWaveLab/SolitonGases.jl) | `335a3a37-9b7f-48d1-a991-bcbf2dde6dc4` |
 
 Use `Pkg.update()` to take compatible updates. Preserve both `Project.toml` and `Manifest.toml` to reproduce an earlier calculation. Add the two registries and run `Pkg.instantiate()` in that project.
