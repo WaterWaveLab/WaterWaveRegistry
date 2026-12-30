@@ -1,0 +1,7 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+["0.1.0"]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
+WaveContinuation = "0594c88b-798d-4a06-8836-c31d5322f5b1"
+WaveOrbits = "d9bff23f-11a3-4717-ad97-90bf50a1a1d1"
