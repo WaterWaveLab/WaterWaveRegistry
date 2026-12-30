@@ -32,6 +32,10 @@ path = "W/WaveTurbulence"
 name = "Babenko"
 path = "B/Babenko"
 
+[packages.91fb29ea-e4cc-4db8-98cd-1cad12674892]
+name = "InternalWaveKinematics"
+path = "I/InternalWaveKinematics"
+
 [packages.a0308b35-836b-4027-8b8a-1973adc92b87]
 name = "WaveEnvelopes"
 path = "W/WaveEnvelopes"
