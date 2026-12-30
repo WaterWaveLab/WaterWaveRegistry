@@ -56,6 +56,10 @@ path = "W/WaveStability"
 name = "WaterWaveTestSuite"
 path = "W/WaterWaveTestSuite"
 
+[packages.acb301f4-cfaa-4f82-8a90-461e17903e41]
+name = "MaslovEvans"
+path = "M/MaslovEvans"
+
 [packages.afd7bf03-9ec5-4f70-bbf0-93a12d007ba5]
 name = "WaterWaveBase"
 path = "W/WaterWaveBase"
