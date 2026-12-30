@@ -44,6 +44,10 @@ path = "W/WaterWaveTestSuite"
 name = "WaterWaveBase"
 path = "W/WaterWaveBase"
 
+[packages.b7cfd742-2396-469f-947f-f2408c495fe4]
+name = "SteadyWaterWaves"
+path = "S/SteadyWaterWaves"
+
 [packages.e3b1a304-c351-46a3-820e-a3ae6bc1d6b1]
 name = "DispersiveWaterWaves"
 path = "D/DispersiveWaterWaves"
