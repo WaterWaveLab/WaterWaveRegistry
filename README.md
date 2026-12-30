@@ -48,5 +48,6 @@ Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
 | [WaveStability](https://github.com/WaterWaveLab/WaveStability.jl) | `a4e8d5ec-037c-44a6-8e5e-3f5ad7943327` |
 | [InternalWaveKinematics](https://github.com/WaterWaveLab/InternalWaveKinematics.jl) | `91fb29ea-e4cc-4db8-98cd-1cad12674892` |
 | [TsunamiSources](https://github.com/WaterWaveLab/TsunamiSources.jl) | `79c79c56-70f1-4337-b997-7d4c53d4b5ca` |
+| [VariationalWaves](https://github.com/WaterWaveLab/VariationalWaves.jl) | `13948036-f196-46b1-95ca-62c3b92163b0` |
 
 Use `Pkg.update()` to take compatible updates. Preserve both `Project.toml` and `Manifest.toml` to reproduce an earlier calculation. Add the two registries and run `Pkg.instantiate()` in that project.
