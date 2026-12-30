@@ -48,6 +48,10 @@ path = "W/WaterWaveBase"
 name = "SteadyWaterWaves"
 path = "S/SteadyWaterWaves"
 
+[packages.d9bff23f-11a3-4717-ad97-90bf50a1a1d1]
+name = "WaveOrbits"
+path = "W/WaveOrbits"
+
 [packages.e3b1a304-c351-46a3-820e-a3ae6bc1d6b1]
 name = "DispersiveWaterWaves"
 path = "D/DispersiveWaterWaves"

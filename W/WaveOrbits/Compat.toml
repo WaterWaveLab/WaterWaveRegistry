@@ -1,0 +1,10 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+["0.1.0"]
+AbstractFFTs = "1.5.0-1"
+FFTW = "1.8.0-1"
+LinearAlgebra = "1.10.0-1"
+SparseArrays = "1.10.0-1"
+WaterWaveBase = "0.1"
+WaveContinuation = "0.1"
+julia = "1.10.0-1"
