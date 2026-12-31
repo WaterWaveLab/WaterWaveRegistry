@@ -7,103 +7,81 @@ uuid = "f8782329-0153-454f-b6a1-9e4738574017"
 [packages.0594c88b-798d-4a06-8836-c31d5322f5b1]
 name = "WaveContinuation"
 path = "W/WaveContinuation"
-
+[packages.06349253-c088-42fb-8f49-580eb5ccc182]
+name = "DispersiveHydrodynamics"
+path = "D/DispersiveHydrodynamics"
 [packages.13948036-f196-46b1-95ca-62c3b92163b0]
 name = "VariationalWaves"
 path = "V/VariationalWaves"
-
 [packages.335a3a37-9b7f-48d1-a991-bcbf2dde6dc4]
 name = "SolitonGases"
 path = "S/SolitonGases"
-
 [packages.353f8271-4301-45a6-b50a-29583dde0af5]
 name = "WaterWaveBenchmarks"
 path = "W/WaterWaveBenchmarks"
-
 [packages.409c2684-606d-4919-8aa8-6a61e44d539b]
 name = "ConformalWaterWaves"
 path = "C/ConformalWaterWaves"
-
 [packages.4586b77f-49ff-41f4-a090-8a0018f4a35f]
 name = "UnstablePeriodicOrbits"
 path = "U/UnstablePeriodicOrbits"
-
 [packages.630d4e9e-f302-4567-8914-e453befcafca]
 name = "ClamondGrue"
 path = "C/ClamondGrue"
-
 [packages.79c79c56-70f1-4337-b997-7d4c53d4b5ca]
 name = "TsunamiSources"
 path = "T/TsunamiSources"
-
 [packages.83528a95-dff6-451a-bc93-9b8c749db4fe]
 name = "ApproximatingSplines"
 path = "A/ApproximatingSplines"
-
 [packages.84ed5d8c-1676-4f0e-9c1e-c9d9add84c07]
 name = "ContinuationManifolds"
 path = "C/ContinuationManifolds"
-
 [packages.91250859-2822-40df-b84d-97bc48161d2b]
 name = "WaveTurbulence"
 path = "W/WaveTurbulence"
-
 [packages.917e140c-f59e-4cb1-9590-bef54f24140d]
 name = "Babenko"
 path = "B/Babenko"
-
 [packages.91fb29ea-e4cc-4db8-98cd-1cad12674892]
 name = "InternalWaveKinematics"
 path = "I/InternalWaveKinematics"
-
 [packages.a0308b35-836b-4027-8b8a-1973adc92b87]
 name = "WaveEnvelopes"
 path = "W/WaveEnvelopes"
-
 [packages.a4e8d5ec-037c-44a6-8e5e-3f5ad7943327]
 name = "WaveStability"
 path = "W/WaveStability"
-
 [packages.a9ddfc89-8379-4b0a-b837-3f8d1184d7ea]
 name = "WaterWaveTestSuite"
 path = "W/WaterWaveTestSuite"
-
 [packages.acb301f4-cfaa-4f82-8a90-461e17903e41]
 name = "MaslovEvans"
 path = "M/MaslovEvans"
-
 [packages.afd7bf03-9ec5-4f70-bbf0-93a12d007ba5]
 name = "WaterWaveBase"
 path = "W/WaterWaveBase"
-
 [packages.b7cfd742-2396-469f-947f-f2408c495fe4]
 name = "SteadyWaterWaves"
 path = "S/SteadyWaterWaves"
-
 [packages.c530e4a4-9205-4667-91b3-2e0640099d86]
 name = "WaveBifurcations"
 path = "W/WaveBifurcations"
-
 [packages.d9bff23f-11a3-4717-ad97-90bf50a1a1d1]
 name = "WaveOrbits"
 path = "W/WaveOrbits"
-
 [packages.e3b1a304-c351-46a3-820e-a3ae6bc1d6b1]
 name = "DispersiveWaterWaves"
 path = "D/DispersiveWaterWaves"
-
 [packages.e71bfc26-e85f-4b0d-938c-f5d036c101d7]
 name = "WaveTimeSteppers"
 path = "W/WaveTimeSteppers"
-
 [packages.ea711254-d544-4924-b4c4-cc90f027a498]
 name = "WaveStatistics"
 path = "W/WaveStatistics"
-
 [packages.f143b319-3fb9-4a69-b50e-08520b1b299e]
 name = "LyapunovDynamics"
 path = "L/LyapunovDynamics"
-
 [packages.f40e2b34-6321-4497-9706-ddba9c3c8b68]
 name = "HighOrderSpectral"
 path = "H/HighOrderSpectral"

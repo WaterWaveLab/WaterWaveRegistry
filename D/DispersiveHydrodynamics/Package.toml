@@ -1,0 +1,5 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "DispersiveHydrodynamics"
+repo = "https://github.com/WaterWaveLab/DispersiveHydrodynamics.jl.git"
+uuid = "06349253-c088-42fb-8f49-580eb5ccc182"

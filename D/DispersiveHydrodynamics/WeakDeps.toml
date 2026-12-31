@@ -1,0 +1,6 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+["0.1.0"]
+DispersiveWaterWaves = "e3b1a304-c351-46a3-820e-a3ae6bc1d6b1"
+VariationalWaves = "13948036-f196-46b1-95ca-62c3b92163b0"
+WaveTimeSteppers = "e71bfc26-e85f-4b0d-938c-f5d036c101d7"

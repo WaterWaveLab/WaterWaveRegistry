@@ -1,0 +1,6 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+["0.1.0"]
+DispersiveWaterWaves = "0.1"
+VariationalWaves = "0.1"
+WaveTimeSteppers = "0.3"
