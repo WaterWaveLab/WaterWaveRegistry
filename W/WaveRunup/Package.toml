@@ -1,0 +1,5 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "WaveRunup"
+repo = "https://github.com/WaterWaveLab/WaveRunup.jl.git"
+uuid = "b5b66fa1-3ec9-46ef-b837-1818108c6acd"

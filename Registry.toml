@@ -61,6 +61,9 @@ path = "M/MaslovEvans"
 [packages.afd7bf03-9ec5-4f70-bbf0-93a12d007ba5]
 name = "WaterWaveBase"
 path = "W/WaterWaveBase"
+[packages.b5b66fa1-3ec9-46ef-b837-1818108c6acd]
+name = "WaveRunup"
+path = "W/WaveRunup"
 [packages.b7cfd742-2396-469f-947f-f2408c495fe4]
 name = "SteadyWaterWaves"
 path = "S/SteadyWaterWaves"
