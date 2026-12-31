@@ -1,0 +1,5 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "WaterWaveBEM"
+repo = "https://github.com/WaterWaveLab/WaterWaveBEM.jl.git"
+uuid = "1806ba37-bdf5-4831-8821-c685ac6faf0e"
