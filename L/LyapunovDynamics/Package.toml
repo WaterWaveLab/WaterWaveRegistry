@@ -1,0 +1,5 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "LyapunovDynamics"
+repo = "https://github.com/WaterWaveLab/LyapunovDynamics.jl.git"
+uuid = "f143b319-3fb9-4a69-b50e-08520b1b299e"

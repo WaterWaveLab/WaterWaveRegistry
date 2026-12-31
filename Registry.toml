@@ -100,6 +100,10 @@ path = "W/WaveTimeSteppers"
 name = "WaveStatistics"
 path = "W/WaveStatistics"
 
+[packages.f143b319-3fb9-4a69-b50e-08520b1b299e]
+name = "LyapunovDynamics"
+path = "L/LyapunovDynamics"
+
 [packages.f40e2b34-6321-4497-9706-ddba9c3c8b68]
 name = "HighOrderSpectral"
 path = "H/HighOrderSpectral"
