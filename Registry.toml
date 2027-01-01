@@ -112,6 +112,10 @@ path = "W/WaveTimeSteppers"
 name = "WaveStatistics"
 path = "W/WaveStatistics"
 
+[packages.f101981f-2a32-4d37-9dd9-dfe4b8c278cb]
+name = "WaterWaveOptics"
+path = "W/WaterWaveOptics"
+
 [packages.f143b319-3fb9-4a69-b50e-08520b1b299e]
 name = "LyapunovDynamics"
 path = "L/LyapunovDynamics"
