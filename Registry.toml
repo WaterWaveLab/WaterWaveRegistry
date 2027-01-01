@@ -40,6 +40,10 @@ path = "C/ConformalWaterWaves"
 name = "UnstablePeriodicOrbits"
 path = "U/UnstablePeriodicOrbits"
 
+[packages.498bfcda-b151-4d2d-928a-9984fe5ca205]
+name = "WaveKinetics"
+path = "W/WaveKinetics"
+
 [packages.630d4e9e-f302-4567-8914-e453befcafca]
 name = "ClamondGrue"
 path = "C/ClamondGrue"
