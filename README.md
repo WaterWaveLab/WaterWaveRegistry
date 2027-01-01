@@ -58,5 +58,6 @@ Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
 | [WaterWaveBEM](https://github.com/WaterWaveLab/WaterWaveBEM.jl) | `1806ba37-bdf5-4831-8821-c685ac6faf0e` |
 | [SphericalWaterWaves](https://github.com/WaterWaveLab/SphericalWaterWaves.jl) | `f34ff809-c6d0-484e-b2ac-14dc0ec497a1` |
 | [WaterWaveOptics](https://github.com/WaterWaveLab/WaterWaveOptics.jl) | `f101981f-2a32-4d37-9dd9-dfe4b8c278cb` |
+| [ShipWaves](https://github.com/WaterWaveLab/ShipWaves.jl) | `99789ca0-e7d8-48c8-9726-ac3a29e13746` |
 
 Use `Pkg.update()` to take compatible updates. Preserve both `Project.toml` and `Manifest.toml` to reproduce an earlier calculation. Add the two registries and run `Pkg.instantiate()` in that project.

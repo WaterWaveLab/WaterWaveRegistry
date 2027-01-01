@@ -64,6 +64,10 @@ path = "B/Babenko"
 name = "InternalWaveKinematics"
 path = "I/InternalWaveKinematics"
 
+[packages.99789ca0-e7d8-48c8-9726-ac3a29e13746]
+name = "ShipWaves"
+path = "S/ShipWaves"
+
 [packages.a0308b35-836b-4027-8b8a-1973adc92b87]
 name = "WaveEnvelopes"
 path = "W/WaveEnvelopes"
