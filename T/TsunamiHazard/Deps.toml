@@ -1,0 +1,10 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+["0.1.0"]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+TsunamiSources = "79c79c56-70f1-4337-b997-7d4c53d4b5ca"
+WaterWaveBase = "afd7bf03-9ec5-4f70-bbf0-93a12d007ba5"
+WaterWaveOptics = "f101981f-2a32-4d37-9dd9-dfe4b8c278cb"
+WaveRunup = "b5b66fa1-3ec9-46ef-b837-1818108c6acd"

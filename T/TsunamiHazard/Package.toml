@@ -1,0 +1,5 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "TsunamiHazard"
+repo = "https://github.com/WaterWaveLab/TsunamiHazard.jl.git"
+uuid = "1ffe1639-acb6-4557-b0be-e1677a868af7"

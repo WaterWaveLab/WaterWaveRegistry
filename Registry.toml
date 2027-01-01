@@ -20,6 +20,10 @@ path = "V/VariationalWaves"
 name = "WaterWaveBEM"
 path = "W/WaterWaveBEM"
 
+[packages.1ffe1639-acb6-4557-b0be-e1677a868af7]
+name = "TsunamiHazard"
+path = "T/TsunamiHazard"
+
 [packages.335a3a37-9b7f-48d1-a991-bcbf2dde6dc4]
 name = "SolitonGases"
 path = "S/SolitonGases"
