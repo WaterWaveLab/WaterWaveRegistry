@@ -100,6 +100,10 @@ path = "S/SteadyWaterWaves"
 name = "WaveBifurcations"
 path = "W/WaveBifurcations"
 
+[packages.ceb99b57-f461-45c2-8337-b9085d4350ef]
+name = "HarbourWaves"
+path = "H/HarbourWaves"
+
 [packages.d965a1c9-e796-41d7-9521-aad8af4e3e3d]
 name = "WaveAction"
 path = "W/WaveAction"

@@ -58,6 +58,7 @@ Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
 | [WaterWaveBEM](https://github.com/WaterWaveLab/WaterWaveBEM.jl) | `1806ba37-bdf5-4831-8821-c685ac6faf0e` |
 | [SphericalWaterWaves](https://github.com/WaterWaveLab/SphericalWaterWaves.jl) | `f34ff809-c6d0-484e-b2ac-14dc0ec497a1` |
 | [WaterWaveOptics](https://github.com/WaterWaveLab/WaterWaveOptics.jl) | `f101981f-2a32-4d37-9dd9-dfe4b8c278cb` |
+| [HarbourWaves](https://github.com/WaterWaveLab/HarbourWaves.jl) | `ceb99b57-f461-45c2-8337-b9085d4350ef` |
 | [ShipWaves](https://github.com/WaterWaveLab/ShipWaves.jl) | `99789ca0-e7d8-48c8-9726-ac3a29e13746` |
 | [WaveAction](https://github.com/WaterWaveLab/WaveAction.jl) | `d965a1c9-e796-41d7-9521-aad8af4e3e3d` |
 
