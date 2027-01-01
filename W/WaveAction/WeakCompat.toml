@@ -1,0 +1,7 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+["0.1.0"]
+KernelAbstractions = "0.9-0.10"
+WaveRunup = "0.1"
+WaveStatistics = "0.1"
+WaveTurbulence = "0.2"

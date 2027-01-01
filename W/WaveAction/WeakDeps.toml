@@ -1,0 +1,7 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+["0.1.0"]
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+WaveRunup = "b5b66fa1-3ec9-46ef-b837-1818108c6acd"
+WaveStatistics = "ea711254-d544-4924-b4c4-cc90f027a498"
+WaveTurbulence = "91250859-2822-40df-b84d-97bc48161d2b"
