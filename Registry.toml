@@ -72,6 +72,10 @@ path = "S/ShipWaves"
 name = "WaveEnvelopes"
 path = "W/WaveEnvelopes"
 
+[packages.a288dcc3-00aa-49f4-9d5f-150bb4d31fe2]
+name = "WaveUncertainty"
+path = "W/WaveUncertainty"
+
 [packages.a4e8d5ec-037c-44a6-8e5e-3f5ad7943327]
 name = "WaveStability"
 path = "W/WaveStability"
