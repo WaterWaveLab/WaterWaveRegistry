@@ -51,8 +51,11 @@ Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
 | [VariationalWaves](https://github.com/WaterWaveLab/VariationalWaves.jl) | `13948036-f196-46b1-95ca-62c3b92163b0` |
 | [MaslovEvans](https://github.com/WaterWaveLab/MaslovEvans.jl) | `acb301f4-cfaa-4f82-8a90-461e17903e41` |
 | [WaveStatistics](https://github.com/WaterWaveLab/WaveStatistics.jl) | `ea711254-d544-4924-b4c4-cc90f027a498` |
+| [WaveBifurcations](https://github.com/WaterWaveLab/WaveBifurcations.jl) | `c530e4a4-9205-4667-91b3-2e0640099d86` |
+| [ContinuationManifolds](https://github.com/WaterWaveLab/ContinuationManifolds.jl) | `84ed5d8c-1676-4f0e-9c1e-c9d9add84c07` |
 | [UnstablePeriodicOrbits](https://github.com/WaterWaveLab/UnstablePeriodicOrbits.jl) | `4586b77f-49ff-41f4-a090-8a0018f4a35f` |
 | [SolitonGases](https://github.com/WaterWaveLab/SolitonGases.jl) | `335a3a37-9b7f-48d1-a991-bcbf2dde6dc4` |
+| [LyapunovDynamics](https://github.com/WaterWaveLab/LyapunovDynamics.jl) | `f143b319-3fb9-4a69-b50e-08520b1b299e` |
 | [DispersiveHydrodynamics](https://github.com/WaterWaveLab/DispersiveHydrodynamics.jl) | `06349253-c088-42fb-8f49-580eb5ccc182` |
 | [WaveRunup](https://github.com/WaterWaveLab/WaveRunup.jl) | `b5b66fa1-3ec9-46ef-b837-1818108c6acd` |
 | [WaterWaveBEM](https://github.com/WaterWaveLab/WaterWaveBEM.jl) | `1806ba37-bdf5-4831-8821-c685ac6faf0e` |
@@ -61,6 +64,7 @@ Pkg.add(Pkg.PackageSpec(name = "WaterWaveBase",
 | [HarbourWaves](https://github.com/WaterWaveLab/HarbourWaves.jl) | `ceb99b57-f461-45c2-8337-b9085d4350ef` |
 | [ShipWaves](https://github.com/WaterWaveLab/ShipWaves.jl) | `99789ca0-e7d8-48c8-9726-ac3a29e13746` |
 | [WaveAction](https://github.com/WaterWaveLab/WaveAction.jl) | `d965a1c9-e796-41d7-9521-aad8af4e3e3d` |
+| [WaveUncertainty](https://github.com/WaterWaveLab/WaveUncertainty.jl) | `a288dcc3-00aa-49f4-9d5f-150bb4d31fe2` |
 | [TsunamiHazard](https://github.com/WaterWaveLab/TsunamiHazard.jl) | `1ffe1639-acb6-4557-b0be-e1677a868af7` |
 | [WaveKinetics](https://github.com/WaterWaveLab/WaveKinetics.jl) | `498bfcda-b151-4d2d-928a-9984fe5ca205` |
 | [WaveInversion](https://github.com/WaterWaveLab/WaveInversion.jl) | `b951dc00-62ec-4eac-a543-afd0bfb47d1b` |
