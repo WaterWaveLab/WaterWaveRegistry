@@ -1,0 +1,5 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+name = "WaveInversion"
+repo = "https://github.com/WaterWaveLab/WaveInversion.jl.git"
+uuid = "b951dc00-62ec-4eac-a543-afd0bfb47d1b"

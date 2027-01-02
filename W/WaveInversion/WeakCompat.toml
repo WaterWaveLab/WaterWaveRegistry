@@ -1,0 +1,9 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+
+["0.1.0"]
+KernelAbstractions = "0.9-0.10"
+SphericalWaterWaves = "0.1"
+TsunamiSources = "0.1"
+WaterWaveOptics = "0.1"
+WaveAction = "0.1"
+WaveRunup = "0.1"
